@@ -38,6 +38,20 @@ npm run preview
 npm run lint
 ```
 
+## Deployment ke Netlify
+
+Gunakan konfigurasi berikut pada pengaturan build Netlify:
+
+| Pengaturan | Nilai |
+| --- | --- |
+| App name | `fian-dibimbing-day35.netlify.app` |
+| Branch to publish | `main` |
+| Base directory | `deployment-frontend` |
+| Build command | `npm run build` |
+| Publish directory | `dist` |
+
+Catatan: konfigurasi di atas mengasumsikan file proyek berada di direktori root repository. Saat ini `package.json` dan aplikasi berada di `deployment-frontend`, jadi sesuaikan base directory ke `deployment-frontend` jika deployment dijalankan langsung dari struktur repository ini.
+
 ## Halaman dan akses
 
 | Halaman | Path | Akses |
