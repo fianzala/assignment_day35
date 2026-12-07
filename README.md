@@ -23,7 +23,7 @@ Aplikasi katalog produk berbasis React dan Fake Store API. Pengunjung dapat meli
 
 ## Menjalankan aplikasi
 
-Dari folder `api-store-integration`, jalankan:
+Dari folder `deployment-frontend`, jalankan:
 
 ```bash
 npm install
@@ -78,10 +78,4 @@ Operasi tambah, ubah, dan hapus pada Fake Store API bersifat simulasi dan tidak 
 
 ## Repository
 
-[GitHub: fianzala/assignment_day30](https://github.com/fianzala/assignment_day30)
-
-Untuk mengambil branch `final`:
-
-```bash
-git clone --branch final https://github.com/fianzala/assignment_day30.git
-```
+[GitHub: fianzala/assignment_day35](https://github.com/fianzala/assignment_day35.git)
